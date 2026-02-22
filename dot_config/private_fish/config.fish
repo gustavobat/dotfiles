@@ -94,7 +94,7 @@ alias gp="git push"
 alias gpf="git push --force-with-lease"
 
 # Helper to edit config files
-alias fishcfg="$EDITOR $HOME/.config/fish/config.fish"
+alias fishcfg="chezmoi edit $HOME/.config/fish/config.fish"
 alias fishsrc="source $HOME/.config/fish/config.fish"
 
 # Env vars
